@@ -5,7 +5,7 @@
 [![Twitter Badge](https://img.shields.io/badge/-@YashankGarg-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/YashankGarg)](https://twitter.com/YashankGarg) [![Linkedin Badge](https://img.shields.io/badge/-yashankgarg-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yashankgarg/)](https://www.linkedin.com/in/yashankgarg/)
 [![Gmail Badge](https://img.shields.io/badge/-yashankgarg04@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:mailharshkhatri@gmail.com)](mailto:yashankgarg04@gmail.com)
 
-I am Yashank Garg 😃. I am from Palwal, Haryana and currently pursuing my BTech from Guru Jambheshwar University of Science and Technology in CSE with Specialization in AI and ML . I Love to explore and learn new technologies
+I am Yashank Garg 😃. I am from Palwal, Haryana and currently pursuing my MTech from Indian Institute of Technology Mandi in CSE . I Love to explore and learn new technologies
 ## ⚡ Technologies
 Talk to me about:
 - Front-end development using **HTML, Javascript, CSS, Bootstrap,ReactJS**.
